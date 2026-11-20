@@ -1,0 +1,11 @@
+@Vaultigma.Bff_HostAddress = http://localhost:5099
+
+GET {{Vaultigma.Bff_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{Vaultigma.Bff_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

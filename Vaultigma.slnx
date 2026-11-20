@@ -1,4 +1,7 @@
 <Solution>
+  <Folder Name="/apps/">
+    <Project Path="apps/Vaultigma.Bff/Vaultigma.Bff.csproj" />
+  </Folder>
   <Folder Name="/services/" />
   <Folder Name="/services/graph/">
     <Project Path="services/graph/Vaultigma.Graph.Api/Vaultigma.Graph.Api.csproj" />
