@@ -1,1 +1,7 @@
-/* You can add global styles to this file, and also import other style files */
+@use './styles/themes/dark';
+@use './styles/themes/light';
+
+@use './styles/components/button';
+@use './styles/components/input';
+@use './styles/components/scrollbar';
+@use './styles/components/tooltip';
