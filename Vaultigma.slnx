@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/apps/">
+    <Project Path="apps/Vaultigma.Bff/Vaultigma.Bff.csproj" />
+  </Folder>
+  <Folder Name="/services/" />
+  <Folder Name="/services/vault/">
+    <Project Path="services/vault/Vaultigma.Vault.Api/Vaultigma.Vault.Api.csproj" />
+    <Project Path="services/vault/Vaultigma.Vault.Application/Vaultigma.Vault.Application.csproj" />
+    <Project Path="services/vault/Vaultigma.Vault.Domain/Vaultigma.Vault.Domain.csproj" />
+    <Project Path="services/vault/Vaultigma.Vault.Infrastructure/Vaultigma.Vault.Infrastructure.csproj" />
+  </Folder>
+</Solution>
